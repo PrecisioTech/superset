@@ -1,5 +1,6 @@
 {
-  "compilerOptions": {
+  "compilerOptions":
+  {
     // syntax rules
     "strict": true,
 
@@ -7,7 +8,8 @@
 
     // environment
     "target": "es6",
-    "lib": ["DOM", "ESNext"],
+    "lib":
+    ["DOM", "ESNext"],
     "module": "esnext",
 
     // output
@@ -16,14 +18,9 @@
     "declaration": true
   },
 
-  "include": [
-    "src/**/*"
-  ],
+  "include":
+  ["src/**/*"],
 
-  "exclude": [
-    "tests",
-    "dist",
-    "lib",
-    "node_modules"
-  ]
+  "exclude":
+  ["tests", "dist", "lib", "node_modules"]
 }

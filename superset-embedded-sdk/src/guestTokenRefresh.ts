@@ -23,7 +23,8 @@ export const MIN_REFRESH_WAIT_MS = 10000 // avoid blasting requests as fast as t
 export const DEFAULT_TOKEN_EXP_MS = 300000 // (5 min) used only when parsing guest token exp fails
 
 // when do we refresh the guest token?
-export function getGuestTokenRefreshTiming(currentGuestToken: string) {
+export function getGuestTokenRefreshTiming(currentGuestToken: string)
+{
   const parsedJwt = jwtDecode<Record<string, any>>(currentGuestToken);
   // if exp is int, it is in seconds, but Date() takes milliseconds
   const exp = new Date(/[^0-9\.]/g.test(parsedJwt.exp) ? parsedJwt.exp : parseFloat(parsedJwt.exp) * 1000);

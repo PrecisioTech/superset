@@ -17,7 +17,8 @@
  * under the License.
  */
 
-module.exports = {
+module.exports =
+{
   presets: [
     "@babel/preset-typescript",
     "@babel/preset-env"
