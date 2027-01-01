@@ -19,20 +19,24 @@
 
 const path = require('path');
 
-module.exports = {
+module.exports =
+{
   entry: './src/index.ts',
-  output: {
+  output:
+  {
     filename: 'index.js',
     path: path.resolve(__dirname, 'bundle'),
 
     // this exposes the library's exports under a global variable
-    library: {
+    library:
+    {
       name: "supersetEmbeddedSdk",
       type: "umd"
     }
   },
   devtool: "source-map",
-  module: {
+  module:
+  {
     rules: [
       {
         test: /\.[tj]s$/,
@@ -43,7 +47,8 @@ module.exports = {
       },
     ],
   },
-  resolve: {
+  resolve:
+  {
     extensions: ['.ts', '.js'],
   },
 };

@@ -33,21 +33,25 @@ import { getGuestTokenRefreshTiming } from './guestTokenRefresh';
  */
 export type GuestTokenFetchFn = () => Promise<string>;
 
-export type UiConfigType = {
+export type UiConfigType =
+{
   hideTitle?: boolean
   hideTab?: boolean
   hideChartControls?: boolean
-  filters?: {
+  filters?:
+  {
     [key: string]: boolean | undefined
     visible?: boolean
     expanded?: boolean
   }
-  urlParams?: {
+  urlParams?:
+  {
     [key: string]: any
   }
 }
 
-export type EmbedDashboardParams = {
+export type EmbedDashboardParams =
+{
   /** The id provided by the embed configuration UI in Superset */
   id: string
   /** The domain where Superset can be located, with protocol, such as: https://superset.example.com */
@@ -66,11 +70,13 @@ export type EmbedDashboardParams = {
   iframeSandboxExtras?: string[]
 }
 
-export type Size = {
+export type Size =
+{
   width: number, height: number
 }
 
-export type EmbeddedDashboard = {
+export type EmbeddedDashboard =
+{
   getScrollSize: () => Promise<Size>
   unmount: () => void
   getDashboardPermalink: (anchor: string) => Promise<string>
@@ -89,37 +95,48 @@ export async function embedDashboard({
   debug = false,
   iframeTitle = "Embedded Dashboard",
   iframeSandboxExtras = []
-}: EmbedDashboardParams): Promise<EmbeddedDashboard> {
-  function log(...info: unknown[]) {
-    if (debug) {
+}: EmbedDashboardParams): Promise<EmbeddedDashboard>
+{
+  function log(...info: unknown[])
+  {
+    if (debug)
+    {
       console.debug(`[superset-embedded-sdk][dashboard ${id}]`, ...info);
     }
   }
 
   log('embedding');
 
-  if (supersetDomain.endsWith("/")) {
+  if (supersetDomain.endsWith("/"))
+  {
     supersetDomain = supersetDomain.slice(0, -1);
   }
 
-  function calculateConfig() {
+  function calculateConfig()
+  {
     let configNumber = 0
-    if(dashboardUiConfig) {
-      if(dashboardUiConfig.hideTitle) {
+    if(dashboardUiConfig)
+    {
+      if(dashboardUiConfig.hideTitle)
+      {
         configNumber += 1
       }
-      if(dashboardUiConfig.hideTab) {
+      if(dashboardUiConfig.hideTab)
+      {
         configNumber += 2
       }
-      if(dashboardUiConfig.hideChartControls) {
+      if(dashboardUiConfig.hideChartControls)
+      {
         configNumber += 8
       }
     }
     return configNumber
   }
 
-  async function mountIframe(): Promise<Switchboard> {
-    return new Promise(resolve => {
+  async function mountIframe(): Promise<Switchboard>
+  {
+    return new Promise(resolve =>
+    {
       const iframe = document.createElement('iframe');
       const dashboardConfigUrlParams = dashboardUiConfig ? {uiConfig: `${calculateConfig()}`} : undefined;
       const filterConfig = dashboardUiConfig?.filters || {}
@@ -128,7 +145,12 @@ export async function embedDashboard({
         key => [DASHBOARD_UI_FILTER_CONFIG_URL_PARAM_KEY[key], filterConfig[key]]))
 
       // Allow url query parameters from dashboardUiConfig.urlParams to override the ones from filterConfig
-      const urlParams = {...dashboardConfigUrlParams, ...filterConfigUrlParams, ...dashboardUiConfig?.urlParams}
+      const urlParams =
+      {
+        ...dashboardConfigUrlParams,
+        ...filterConfigUrlParams,
+        ...dashboardUiConfig?.urlParams
+      }
       const urlParamsString = Object.keys(urlParams).length ? '?' + new URLSearchParams(urlParams).toString() : ''
 
       // set up the iframe's sandbox configuration
@@ -139,12 +161,14 @@ export async function embedDashboard({
       iframe.sandbox.add("allow-forms"); // for forms to submit
       iframe.sandbox.add("allow-popups"); // for exporting charts as csv
       // additional sandbox props
-      iframeSandboxExtras.forEach((key: string) => {
+      iframeSandboxExtras.forEach((key: string) =>
+      {
         iframe.sandbox.add(key);
       });
 
       // add the event listener before setting src, to be 100% sure that we capture the load event
-      iframe.addEventListener('load', () => {
+      iframe.addEventListener('load', () =>
+      {
         // MessageChannel allows us to send and receive messages smoothly between our window and the iframe
         // See https://developer.mozilla.org/en-US/docs/Web/API/Channel_Messaging_API
         const commsChannel = new MessageChannel();
@@ -154,15 +178,19 @@ export async function embedDashboard({
         // Send one of the message channel ports to the iframe to initialize embedded comms
         // See https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage
         // we know the content window isn't null because we are in the load event handler.
-        iframe.contentWindow!.postMessage(
-          { type: IFRAME_COMMS_MESSAGE_TYPE, handshake: "port transfer" },
-          supersetDomain,
-          [theirPort],
-        )
+        const handshakeMessage =
+        {
+          type: IFRAME_COMMS_MESSAGE_TYPE, handshake: "port transfer"
+        };
+        iframe.contentWindow!.postMessage(handshakeMessage, supersetDomain, [theirPort])
         log('sent message channel to the iframe');
 
         // return our port from the promise
-        resolve(new Switchboard({ port: ourPort, name: 'superset-embedded-sdk', debug }));
+        const switchboardOptions =
+        {
+          port: ourPort, name: 'superset-embedded-sdk', debug
+        };
+        resolve(new Switchboard(switchboardOptions));
       });
       iframe.src = `${supersetDomain}/embedded/${id}${urlParamsString}`;
       iframe.title = iframeTitle;
@@ -177,18 +205,28 @@ export async function embedDashboard({
     mountIframe(),
   ]);
 
-  ourPort.emit('guestToken', { guestToken });
+  const tokenMessage =
+  {
+    guestToken
+  };
+  ourPort.emit('guestToken', tokenMessage);
   log('sent guest token');
 
-  async function refreshGuestToken() {
+  async function refreshGuestToken()
+  {
     const newGuestToken = await fetchGuestToken();
-    ourPort.emit('guestToken', { guestToken: newGuestToken });
+    const tokenMessage =
+    {
+      guestToken: newGuestToken
+    };
+    ourPort.emit('guestToken', tokenMessage);
     setTimeout(refreshGuestToken, getGuestTokenRefreshTiming(newGuestToken));
   }
 
   setTimeout(refreshGuestToken, getGuestTokenRefreshTiming(guestToken));
 
-  function unmount() {
+  function unmount()
+  {
     log('unmounting');
     //@ts-ignore
     mountPoint.replaceChildren();
@@ -196,13 +234,20 @@ export async function embedDashboard({
 
   const getScrollSize = () => ourPort.get<Size>('getScrollSize');
   const getDashboardPermalink = (anchor: string) =>
-    ourPort.get<string>('getDashboardPermalink', { anchor });
+  {
+    const request =
+    {
+      anchor
+    };
+    return ourPort.get<string>('getDashboardPermalink', request);
+  };
   const getActiveTabs = () => ourPort.get<string[]>('getActiveTabs')
 
-  return {
+  return (
+  {
     getScrollSize,
     unmount,
     getDashboardPermalink,
     getActiveTabs,
-  };
+  });
 }

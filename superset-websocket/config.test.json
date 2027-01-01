@@ -1,12 +1,15 @@
 {
-  "redis": {
+  "redis":
+  {
     "db": 10,
     "password": "some pwd"
   },
-  "statsd": {
+  "statsd":
+  {
     "host": "127.0.0.1",
     "port": 8125,
-    "globalTags": []
+    "globalTags":
+    []
   },
   "redisStreamPrefix": "test-async-events-",
   "jwtSecret": "test123-test123-test123-test123-test123-test123-test123",
