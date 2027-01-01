@@ -19,6 +19,25 @@ under the License.
 
 # Superset
 
+This fork of Apache Superset lets analysts query a database, turn a metric into a chart and share a dashboard. The [offline walkthrough](https://github.com/PrecisioTech/superset/blob/master/docs/hello-world.md) traces **Total Revenue** from a sample dashboard to the calculation that produces it. It runs with Python alone.
+
+[Architecture](https://github.com/PrecisioTech/superset/blob/master/docs/architecture.md) · [4K repository card](https://github.com/PrecisioTech/superset/blob/master/docs/repository-card.svg) · [Engineering report cards](https://github.com/PrecisioTech/superset/blob/master/docs/report-cards/README.md)
+
+## Working in this checkout
+
+| Area | What it does |
+| --- | --- |
+| [Server](https://github.com/PrecisioTech/superset/tree/master/superset) | Flask serves the API and UI entry points. SQLAlchemy connects to databases. Celery runs background tasks. |
+| [Browser application](https://github.com/PrecisioTech/superset/tree/master/superset-frontend) | React and TypeScript provide Explore, SQL Lab and dashboard views. Chart plugins turn results into visualizations. |
+| [Embedded SDK](https://github.com/PrecisioTech/superset/tree/master/superset-embedded-sdk) | A host application can mount a dashboard in a frame and control its presentation. |
+| [WebSocket service](https://github.com/PrecisioTech/superset/tree/master/superset-websocket) | An optional Node.js service delivers asynchronous query events from Redis to browsers. |
+
+For a running application, begin with the [Compose instructions in this checkout](https://github.com/PrecisioTech/superset/blob/master/docs/docs/installation/docker-compose.mdx). Review the [Python requirements](https://github.com/PrecisioTech/superset/blob/master/pyproject.toml), [Node version](https://github.com/PrecisioTech/superset/blob/master/superset-frontend/.nvmrc) and [server configuration](https://github.com/PrecisioTech/superset/blob/master/superset/config.py) before building from source. A new database connection may require a separate Python driver.
+
+## Apache Superset project guide
+
+The badges, release links and community resources below refer to the upstream project.
+
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/license/apache-2-0)
 [![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/apache/superset?sort=semver)](https://github.com/apache/superset/tree/latest)
 [![Build Status](https://github.com/apache/superset/workflows/Python/badge.svg)](https://github.com/apache/superset/actions)
@@ -151,7 +170,6 @@ Want to add support for your datastore or data engine? Read more [here](https://
 - Ask and answer questions on [StackOverflow](https://stackoverflow.com/questions/tagged/apache-superset) using the **apache-superset** tag
 - [Join our community's Slack](http://bit.ly/join-superset-slack)
   and please read our [Slack Community Guidelines](https://github.com/apache/superset/blob/master/CODE_OF_CONDUCT.md#slack-community-guidelines)
-- [Join our dev@superset.apache.org Mailing list](https://lists.apache.org/list.html?dev@superset.apache.org). To join, simply send an email to [dev-subscribe@superset.apache.org](mailto:dev-subscribe@superset.apache.org)
 - If you want to help troubleshoot GitHub Issues involving the numerous database drivers that Superset supports, please consider adding your name and the databases you have access to on the [Superset Database Familiarity Rolodex](https://docs.google.com/spreadsheets/d/1U1qxiLvOX0kBTUGME1AHHi6Ywel6ECF8xk_Qy-V9R8c/edit#gid=0)
 - Join Superset's Town Hall and [Operational Model](https://preset.io/blog/the-superset-operational-model-wants-you/) recurring meetings.  Meeting info is available on the [Superset Community Calendar](https://superset.apache.org/community)
 
@@ -212,6 +230,3 @@ Understanding the Superset Points of View
 </a>
 
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
-
-<!-- telemetry/analytics pixel: -->
-<img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=bc1c90cd-bc04-4e11-8c7b-289fb2839492" />

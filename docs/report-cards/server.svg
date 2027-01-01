@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">superset — Superset server · B+</title>
+<desc id="desc">Flask handles chart requests and delegates data retrieval to query commands. Code Cleanliness &amp; Care B+. Strength. ChartDataCommand keeps query execution focused. Gap. The API also handles downloads and response formatting. Efficiency A-. Strength. Cached results can avoid repeated database queries. Gap. A cache miss still requires running the source query. Best Practices A-. Strength. The command checks access before chart execution. Gap. New database engines require driver-specific validation. Consistency B+. Strength. Engine specifications share a common base class. Gap. Individual dialects need custom SQL handling. Code Quality B+. Strength. Query commands translate failures into typed errors. Gap. Response code handles several formats and execution paths. Naming B. Strength. ChartDataCommand describes its unit of work. Gap. The API methods data and get_data differ subtly. Next step. Exercise the same chart with cache hits, misses and background execution and compare the responses.</desc>
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1920" height="238" rx="0" fill="#10263C"/>
+<rect x="0" y="0" width="1920" height="6" rx="0" fill="#86E5CC"/>
+<rect x="62" y="56" width="6" height="13" rx="1.7" fill="#86E5CC"/>
+<rect x="71" y="46" width="6" height="23" rx="1.7" fill="#86E5CC"/>
+<rect x="80" y="51" width="6" height="18" rx="1.7" fill="#86E5CC"/>
+<rect x="89" y="38" width="6" height="31" rx="1.7" fill="#86E5CC"/>
+<text x="112" y="64" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="2.7" textLength="126.7" lengthAdjust="spacingAndGlyphs">PRECISIO</text>
+<path d="M266 44 L266 68" stroke="#587087" stroke-width="2" fill="none"/>
+<text x="291" y="64" fill="#86E5CC" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="2.8" textLength="180.1" lengthAdjust="spacingAndGlyphs">CODE REVIEW</text>
+<text x="500" y="64" fill="#839CB1" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" textLength="6.1" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="526" y="64" fill="#E0E9F4" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0" textLength="92.0" lengthAdjust="spacingAndGlyphs">superset</text>
+<text x="1544" y="64" fill="#86E5CC" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="700" text-anchor="end" letter-spacing="2.2" textLength="114.6" lengthAdjust="spacingAndGlyphs">PROGRAM</text>
+<text x="60" y="141" fill="#FFFFFF" font-family="Arial, Liberation Sans, sans-serif" font-size="62" font-weight="700" text-anchor="start" letter-spacing="0" textLength="468.7" lengthAdjust="spacingAndGlyphs">Superset server</text>
+<text x="64" y="200.5" fill="#DBE6F0" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0" textLength="973.0" lengthAdjust="spacingAndGlyphs">Flask handles chart requests and delegates data retrieval to query commands.</text>
+<path d="M1591 43 L1591 198" stroke="#355068" stroke-width="1.5" fill="none"/>
+<path d="M1757.28 35.31 A87 87 0 0 1 1821.44 72.35" fill="none" stroke="#7EC8FB" stroke-width="10" stroke-linecap="round"/>
+<path d="M1828.72 84.96 A87 87 0 0 1 1828.72 159.04" fill="none" stroke="#61E1AD" stroke-width="10" stroke-linecap="round"/>
+<path d="M1821.44 171.65 A87 87 0 0 1 1757.28 208.69" fill="none" stroke="#61E1AD" stroke-width="10" stroke-linecap="round"/>
+<path d="M1742.72 208.69 A87 87 0 0 1 1678.56 171.65" fill="none" stroke="#7EC8FB" stroke-width="10" stroke-linecap="round"/>
+<path d="M1671.28 159.04 A87 87 0 0 1 1671.28 84.96" fill="none" stroke="#7EC8FB" stroke-width="10" stroke-linecap="round"/>
+<path d="M1678.56 72.35 A87 87 0 0 1 1742.72 35.31" fill="none" stroke="#7EC8FB" stroke-width="10" stroke-linecap="round"/>
+<text x="1750" y="95" fill="#E4EDF6" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="1.6" textLength="92.5" lengthAdjust="spacingAndGlyphs">OVERALL</text>
+<text x="1750" y="163" fill="white" font-family="Arial, Liberation Sans, sans-serif" font-size="73" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="95.3" lengthAdjust="spacingAndGlyphs">B+</text>
+<rect x="0" y="238" width="1920" height="67" rx="0" fill="#EFF4F8"/>
+<text x="62" y="280" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="2.7" textLength="137.6" lengthAdjust="spacingAndGlyphs">DIMENSION</text>
+<text x="446" y="280" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="2.7" textLength="85.7" lengthAdjust="spacingAndGlyphs">GRADE</text>
+<text x="605" y="280" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="2.7" textLength="131.6" lengthAdjust="spacingAndGlyphs">STRENGTH</text>
+<text x="1250" y="280" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="2.7" textLength="51.4" lengthAdjust="spacingAndGlyphs">GAP</text>
+<g transform="translate(62 338)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><path d="M20 3q0 16 16 16-16 0-16 16 0-16-16-16 16 0 16-16Z"/><path d="M32 2v9m-4.5-4.5h9M7 29v8m-4-4h8"/></g>
+<text x="124" y="354" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="216.7" lengthAdjust="spacingAndGlyphs">Code Cleanliness</text>
+<text x="124" y="385" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="164.7" lengthAdjust="spacingAndGlyphs">&amp; Care (CCC)</text>
+<rect x="453" y="328" width="84" height="60" rx="13" fill="#DFF0FB"/>
+<text x="495" y="371" fill="#135C82" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="48.3" lengthAdjust="spacingAndGlyphs">B+</text>
+<circle cx="618" cy="358" r="12.5" fill="#137A5B"/>
+<path d="M612.5 358h11M618 352.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="351.1" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="303.0" lengthAdjust="spacingAndGlyphs">ChartDataCommand keeps</text>
+<text x="649" y="381.9" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="278.0" lengthAdjust="spacingAndGlyphs">query execution focused.</text>
+<circle cx="1262" cy="358" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 358h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="351.1" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="362.8" lengthAdjust="spacingAndGlyphs">The API also handles downloads</text>
+<text x="1293" y="381.9" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="276.6" lengthAdjust="spacingAndGlyphs">and response formatting.</text>
+<rect x="0" y="411" width="1920" height="106" rx="0" fill="#F8FAFC"/>
+<path d="M62 411 L1856 411" stroke="#DBE4EC" stroke-width="1.5" fill="none"/>
+<g transform="translate(62 444)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><path d="M16 22 27 11M5 31a17 17 0 1 1 30 0H5Z"/><circle cx="19" cy="20" r="3"/><path d="M9 15l2 2m8-9v3m10 6 2-2"/></g>
+<text x="124" y="472.8" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="122.8" lengthAdjust="spacingAndGlyphs">Efficiency</text>
+<rect x="453" y="434" width="84" height="60" rx="13" fill="#DBF5E9"/>
+<text x="495" y="477" fill="#0F694F" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="39.0" lengthAdjust="spacingAndGlyphs">A-</text>
+<circle cx="618" cy="464" r="12.5" fill="#137A5B"/>
+<path d="M612.5 464h11M618 458.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="457.1" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="280.8" lengthAdjust="spacingAndGlyphs">Cached results can avoid</text>
+<text x="649" y="487.9" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="304.5" lengthAdjust="spacingAndGlyphs">repeated database queries.</text>
+<circle cx="1262" cy="464" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 464h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="457.1" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="287.6" lengthAdjust="spacingAndGlyphs">A cache miss still requires</text>
+<text x="1293" y="487.9" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="281.7" lengthAdjust="spacingAndGlyphs">running the source query.</text>
+<path d="M62 517 L1856 517" stroke="#DBE4EC" stroke-width="1.5" fill="none"/>
+<g transform="translate(62 550)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><path d="M20 2 5 8v10q0 12 15 20 15-8 15-20V8Z"/><path d="m12 19 5 5 11-11"/></g>
+<text x="124" y="578.8" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="179.2" lengthAdjust="spacingAndGlyphs">Best Practices</text>
+<rect x="453" y="540" width="84" height="60" rx="13" fill="#DBF5E9"/>
+<text x="495" y="583" fill="#0F694F" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="39.0" lengthAdjust="spacingAndGlyphs">A-</text>
+<circle cx="618" cy="570" r="12.5" fill="#137A5B"/>
+<path d="M612.5 570h11M618 564.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="563.1" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="329.3" lengthAdjust="spacingAndGlyphs">The command checks access</text>
+<text x="649" y="593.9" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="254.4" lengthAdjust="spacingAndGlyphs">before chart execution.</text>
+<circle cx="1262" cy="570" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 570h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="563.1" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="339.2" lengthAdjust="spacingAndGlyphs">New database engines require</text>
+<text x="1293" y="593.9" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="273.7" lengthAdjust="spacingAndGlyphs">driver-specific validation.</text>
+<rect x="0" y="623" width="1920" height="106" rx="0" fill="#F8FAFC"/>
+<path d="M62 623 L1856 623" stroke="#DBE4EC" stroke-width="1.5" fill="none"/>
+<g transform="translate(62 656)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><rect x="4" y="4" width="13" height="13" rx="3"/><rect x="4" y="23" width="13" height="13" rx="3"/><rect x="23" y="4" width="13" height="13" rx="3"/><rect x="23" y="23" width="13" height="13" rx="3"/></g>
+<text x="124" y="684.8" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="154.5" lengthAdjust="spacingAndGlyphs">Consistency</text>
+<rect x="453" y="646" width="84" height="60" rx="13" fill="#DFF0FB"/>
+<text x="495" y="689" fill="#135C82" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="48.3" lengthAdjust="spacingAndGlyphs">B+</text>
+<circle cx="618" cy="676" r="12.5" fill="#137A5B"/>
+<path d="M612.5 676h11M618 670.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="669.1" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="325.2" lengthAdjust="spacingAndGlyphs">Engine specifications share a</text>
+<text x="649" y="699.9" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="227.9" lengthAdjust="spacingAndGlyphs">common base class.</text>
+<circle cx="1262" cy="676" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 676h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="684.5" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="512.0" lengthAdjust="spacingAndGlyphs">Individual dialects need custom SQL handling.</text>
+<path d="M62 729 L1856 729" stroke="#DBE4EC" stroke-width="1.5" fill="none"/>
+<g transform="translate(62 762)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><path d="m12 9-10 11 10 11m16-22 10 11-10 11M24 5l-8 30"/></g>
+<text x="124" y="790.8" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="160.3" lengthAdjust="spacingAndGlyphs">Code Quality</text>
+<rect x="453" y="752" width="84" height="60" rx="13" fill="#DFF0FB"/>
+<text x="495" y="795" fill="#135C82" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="48.3" lengthAdjust="spacingAndGlyphs">B+</text>
+<circle cx="618" cy="782" r="12.5" fill="#137A5B"/>
+<path d="M612.5 782h11M618 776.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="775.1" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="300.2" lengthAdjust="spacingAndGlyphs">Query commands translate</text>
+<text x="649" y="805.9" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="275.2" lengthAdjust="spacingAndGlyphs">failures into typed errors.</text>
+<circle cx="1262" cy="782" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 782h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="775.1" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="355.8" lengthAdjust="spacingAndGlyphs">Response code handles several</text>
+<text x="1293" y="805.9" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="321.1" lengthAdjust="spacingAndGlyphs">formats and execution paths.</text>
+<rect x="0" y="835" width="1920" height="106" rx="0" fill="#F8FAFC"/>
+<path d="M62 835 L1856 835" stroke="#DBE4EC" stroke-width="1.5" fill="none"/>
+<g transform="translate(62 868)" stroke="#406583" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65"><path d="M3 5h16L37 23 22 37 3 19Z"/><circle cx="12" cy="13" r="2.8"/></g>
+<text x="124" y="896.8" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" textLength="95.3" lengthAdjust="spacingAndGlyphs">Naming</text>
+<rect x="453" y="858" width="84" height="60" rx="13" fill="#DFF0FB"/>
+<text x="495" y="901" fill="#135C82" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" textLength="26.7" lengthAdjust="spacingAndGlyphs">B</text>
+<circle cx="618" cy="888" r="12.5" fill="#137A5B"/>
+<path d="M612.5 888h11M618 882.5v11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="649" y="896.5" fill="#075F4B" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="517.0" lengthAdjust="spacingAndGlyphs">ChartDataCommand describes its unit of work.</text>
+<circle cx="1262" cy="888" r="12.5" fill="#C13E4E"/>
+<path d="M1256.5 888h11" stroke="#FFF" stroke-width="2.7" stroke-linecap="round"/>
+<text x="1293" y="896.5" fill="#9E3440" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" textLength="539.9" lengthAdjust="spacingAndGlyphs">The API methods data and get_data differ subtly.</text>
+<path d="M410 255 L410 924" stroke="#D6E1EB" stroke-width="1.5" fill="none"/>
+<path d="M572 255 L572 924" stroke="#D6E1EB" stroke-width="1.5" fill="none"/>
+<path d="M1215 255 L1215 924" stroke="#D6E1EB" stroke-width="1.5" fill="none"/>
+<rect x="0" y="941" width="1920" height="139" rx="0" fill="#EAF1F7"/>
+<rect x="63" y="974" width="6" height="73" rx="3" fill="#32678C"/>
+<text x="89" y="996" fill="#305A7D" font-family="Arial, Liberation Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="2.2" textLength="310.1" lengthAdjust="spacingAndGlyphs">RECOMMENDED NEXT STEP</text>
+<text x="89" y="1040.2" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0" textLength="1341.5" lengthAdjust="spacingAndGlyphs">Exercise the same chart with cache hits, misses and background execution and compare the responses.</text>
+<path d="M1591 975 L1591 1046" stroke="#BFCFDC" stroke-width="1.5" fill="none"/>
+<text x="1640" y="996" fill="#46647E" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="2" textLength="148.0" lengthAdjust="spacingAndGlyphs">REVIEW BASE</text>
+<text x="1640" y="1040" fill="#112840" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="1.2" textLength="135.8" lengthAdjust="spacingAndGlyphs">92e8d988</text>
+</svg>

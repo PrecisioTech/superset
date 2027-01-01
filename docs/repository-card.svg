@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc"><title id="title">superset — From a sales question to a shared dashboard</title><desc id="desc">Analysts define a metric once, build charts from the underlying data and give business teams a dashboard they can filter or view inside another application. These counts describe example files. The definitions alone cannot establish a revenue figure or its accuracy. Load the sales examples in a test instance and reconcile the dashboard total with an independent SQL sum.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#F6F8FA"/>
+<rect x="0" y="0" width="1600" height="265" rx="0" fill="#112942"/>
+<rect x="0" y="0" width="1600" height="7" rx="0" fill="#86E5CC"/>
+<rect x="65" y="51" width="6" height="12" rx="1.7" fill="#86E5CC"/>
+<rect x="74" y="41" width="6" height="22" rx="1.7" fill="#86E5CC"/>
+<rect x="83" y="48" width="6" height="15" rx="1.7" fill="#86E5CC"/>
+<rect x="92" y="34" width="6" height="29" rx="1.7" fill="#86E5CC"/>
+<text x="116" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="start" textLength="100.3" lengthAdjust="spacingAndGlyphs">PRECISIO</text>
+<text x="269" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="22" fill="#86E5CC" font-weight="700" text-anchor="start" textLength="91.7" lengthAdjust="spacingAndGlyphs">superset</text>
+<text x="1530" y="59" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#86E5CC" font-weight="700" text-anchor="end" textLength="230.5" lengthAdjust="spacingAndGlyphs">REPOSITORY OVERVIEW</text>
+<text x="62" y="137" font-family="Arial, Liberation Sans, sans-serif" font-size="54" fill="#FFFFFF" font-weight="700" text-anchor="start" textLength="1164.2" lengthAdjust="spacingAndGlyphs">From a sales question to a shared dashboard</text>
+<text x="65" y="190" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#E2EDF4" font-weight="400" text-anchor="start" textLength="1131.5" lengthAdjust="spacingAndGlyphs">Analysts define a metric once, build charts from the underlying data and give business teams a</text>
+<text x="65" y="223" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#E2EDF4" font-weight="400" text-anchor="start" textLength="709.9" lengthAdjust="spacingAndGlyphs">dashboard they can filter or view inside another application.</text>
+<text x="65" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="26.1" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="65" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="236.6" lengthAdjust="spacingAndGlyphs">sample dashboard files</text>
+<text x="565" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="52.3" lengthAdjust="spacingAndGlyphs">82</text>
+<text x="565" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="228.9" lengthAdjust="spacingAndGlyphs">saved chart definitions</text>
+<rect x="527" y="302" width="2" height="84" rx="0" fill="#CFDEE5"/>
+<text x="1065" y="339" font-family="Arial, Liberation Sans, sans-serif" font-size="47" fill="#086553" font-weight="700" text-anchor="start" textLength="52.3" lengthAdjust="spacingAndGlyphs">17</text>
+<text x="1065" y="379" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#4D6374" font-weight="400" text-anchor="start" textLength="266.0" lengthAdjust="spacingAndGlyphs">sample dataset definitions</text>
+<rect x="1027" y="302" width="2" height="84" rx="0" fill="#CFDEE5"/>
+<rect x="64" y="424" width="1470" height="222" rx="17" fill="#FFFFFF"/>
+<rect x="95" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="121" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">01</text>
+<text x="169" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="223.6" lengthAdjust="spacingAndGlyphs">Choose a dataset</text>
+<text x="95" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="368.2" lengthAdjust="spacingAndGlyphs">Start with the sample vehicle sales</text>
+<text x="95" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="374.9" lengthAdjust="spacingAndGlyphs">table and identify the sales column.</text>
+<path d="M521 532h31m-11 -11l11 11 -11 11" stroke="#086553" stroke-width="3.4" fill="none"/>
+<rect x="592" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="618" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">02</text>
+<text x="666" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="193.6" lengthAdjust="spacingAndGlyphs">Define revenue</text>
+<text x="592" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="386.9" lengthAdjust="spacingAndGlyphs">Sum sales for the selected rows and</text>
+<text x="592" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="362.9" lengthAdjust="spacingAndGlyphs">show the total as a single number.</text>
+<path d="M1018 532h31m-11 -11l11 11 -11 11" stroke="#086553" stroke-width="3.4" fill="none"/>
+<rect x="1089" y="452" width="52" height="40" rx="9" fill="#E3F5EF"/>
+<text x="1115" y="481" font-family="Arial, Liberation Sans, sans-serif" font-size="23" fill="#086553" font-weight="700" text-anchor="middle" textLength="25.6" lengthAdjust="spacingAndGlyphs">03</text>
+<text x="1163" y="483" font-family="Arial, Liberation Sans, sans-serif" font-size="27" fill="#086553" font-weight="700" text-anchor="start" textLength="189.1" lengthAdjust="spacingAndGlyphs">Share the view</text>
+<text x="1089" y="538" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="300.2" lengthAdjust="spacingAndGlyphs">Place the chart on the Sales</text>
+<text x="1089" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="346.8" lengthAdjust="spacingAndGlyphs">Dashboard alongside a quarterly</text>
+<text x="1089" y="598" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="124.1" lengthAdjust="spacingAndGlyphs">breakdown.</text>
+<rect x="66" y="687" width="5" height="105" rx="0" fill="#9F432F"/>
+<text x="89" y="704" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#9F432F" font-weight="700" text-anchor="start" textLength="105.9" lengthAdjust="spacingAndGlyphs">LIMITATION</text>
+<text x="89" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="622.5" lengthAdjust="spacingAndGlyphs">These counts describe example files. The definitions alone</text>
+<text x="89" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="519.8" lengthAdjust="spacingAndGlyphs">cannot establish a revenue figure or its accuracy.</text>
+<rect x="814" y="687" width="5" height="105" rx="0" fill="#086553"/>
+<text x="837" y="704" font-family="Arial, Liberation Sans, sans-serif" font-size="19" fill="#086553" font-weight="700" text-anchor="start" textLength="105.6" lengthAdjust="spacingAndGlyphs">NEXT STEP</text>
+<text x="837" y="745" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="641.7" lengthAdjust="spacingAndGlyphs">Load the sales examples in a test instance and reconcile the</text>
+<text x="837" y="775" font-family="Arial, Liberation Sans, sans-serif" font-size="24" fill="#112942" font-weight="400" text-anchor="start" textLength="499.4" lengthAdjust="spacingAndGlyphs">dashboard total with an independent SQL sum.</text>
+<rect x="0" y="836" width="1600" height="64" rx="0" fill="#112942"/>
+<text x="65" y="877" font-family="Arial, Liberation Sans, sans-serif" font-size="21" fill="#FFFFFF" font-weight="400" text-anchor="start" textLength="781.2" lengthAdjust="spacingAndGlyphs">Apache Superset  /  Python  /  Flask  /  React  /  TypeScript  /  SQLAlchemy  /  Redis</text>
+<text x="1534" y="877" font-family="Arial, Liberation Sans, sans-serif" font-size="20" fill="#86E5CC" font-weight="700" text-anchor="end" textLength="192.3" lengthAdjust="spacingAndGlyphs">SOURCE   92e8d988</text>
+</svg>
